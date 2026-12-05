@@ -1,0 +1,1 @@
+# legacy-eslint-config
